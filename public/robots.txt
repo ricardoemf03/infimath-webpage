@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infimath-academia.whop.site/sitemap.xml
